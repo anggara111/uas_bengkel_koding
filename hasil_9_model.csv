@@ -1,0 +1,10 @@
+Model,Accuracy,Precision,Recall,F1-Score,Skenario
+Logistic Regression,0.8438,0.707,0.6433,0.6736,1. Direct
+Logistic Regression,0.78,0.5406,0.7801,0.6387,2. Preprocessing
+Logistic Regression,0.78,0.5407,0.7791,0.6384,3. Tuning
+Random Forest,0.9448,0.9061,0.8699,0.8876,1. Direct
+Random Forest,0.8364,0.7547,0.5089,0.6079,2. Preprocessing
+Random Forest,0.828,0.6407,0.7058,0.6716,3. Tuning
+Voting Classifier,0.9088,0.8666,0.7518,0.8051,1. Direct
+Voting Classifier,0.797,0.5915,0.599,0.5952,2. Preprocessing
+Voting Classifier,0.8176,0.6151,0.7162,0.6618,3. Tuning
